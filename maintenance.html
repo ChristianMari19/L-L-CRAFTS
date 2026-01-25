@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L&L CRAFT CREATIONS</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/128/7096/7096435.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!-- swiper cdn link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+    <a href="index.html" class="logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/7096/7096435.png" alt="New Logo"> &nbsp; L&L CRAFT CREATIONS</a>
+
+    <nav class="navbar">
+        <a href="index.html">home</a>
+        <a href="products.html">products</a>
+        <a href="gallery.html">gallery</a>
+        <a href="proof.html">proof of purchase</a>
+        <a href="about.html">about us</a>
+    </nav>
+
+    <div class="menu-btn">
+        <i class="fas fa-bars"></i>
+    </div>
+</header>
+    <h1>Sorry for Inconvenience, page is under construction.</h1>
+</body>
+<style>body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 100px; /* space for fixed header */
+}
+
+h1 {
+  text-align: center;
+    color: darkorange;
+}
+</style>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+    const menuBtn = document.querySelector(".menu-btn");
+    const navbar = document.querySelector(".header .navbar");
+
+    if(menuBtn && navbar){
+        // Toggle menu
+        menuBtn.addEventListener("click", () => {
+            navbar.classList.toggle("active");
+        });
+
+        // Close menu when clicking a link
+        const navLinks = document.querySelectorAll(".header .navbar a");
+        navLinks.forEach(link => {
+            link.addEventListener("click", () => {
+                navbar.classList.remove("active");
+            });
+        });
+    }
+});
+</script>
+
+</html>
